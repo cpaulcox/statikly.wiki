@@ -1,0 +1,3 @@
+Welcome to the statikly wiki!
+
+=== I'm in asciidoc
