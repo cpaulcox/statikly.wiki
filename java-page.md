@@ -9,3 +9,13 @@ public class Sample {
 }
 
 ```
+
+```kotlin
+
+public class Sample {
+
+  val GLOBAL = "..."
+
+}
+
+```
