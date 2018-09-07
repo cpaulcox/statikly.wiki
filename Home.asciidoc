@@ -6,11 +6,11 @@ Welcome to the statikly wiki!
 * jjjjj
 
 [source,kotlin]
----
+----
 println("hello")
 
 fun main() {
 
 }
 
----
+----
