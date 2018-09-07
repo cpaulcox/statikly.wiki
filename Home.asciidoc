@@ -4,3 +4,13 @@ Welcome to the statikly wiki!
 
 * hhhhh
 * jjjjj
+
+[source,kotlin]
+---
+println("hello")
+
+fun main() {
+
+}
+
+---
